@@ -22,7 +22,7 @@ function vowelChecker(){
     }
     else
     p.innerHTML=`the number of vowels are ${vowels}`;
-    button.disabled= true;
+   vowels=0;
 
 }
 
